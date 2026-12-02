@@ -1236,6 +1236,91 @@ p {
   position: absolute;
 }
 
+.place-page-main {
+  margin: 0 auto;
+  max-width: 1120px;
+  padding: 48px 6% 88px;
+  width: 100%;
+}
+
+.place-page-back {
+  color: var(--green);
+  display: inline-block;
+  font-size: 11px;
+  margin-bottom: 30px;
+}
+
+.place-page-back:hover {
+  color: var(--orange);
+}
+
+.place-page-intro {
+  align-items: center;
+  display: grid;
+  gap: 48px;
+  grid-template-columns: 0.9fr 1.1fr;
+}
+
+.place-page-copy .section-kicker {
+  margin-bottom: 20px;
+}
+
+.place-page-copy h1 {
+  font-family: var(--serif);
+  font-size: clamp(42px, 6vw, 72px);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 1.02;
+  margin: 0 0 20px;
+}
+
+.place-page-copy h1 em {
+  color: var(--green);
+  font-weight: 500;
+}
+
+.place-page-copy > p:last-child {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.85;
+  margin: 0;
+  max-width: 440px;
+}
+
+.place-page-cover {
+  height: 440px;
+  overflow: hidden;
+}
+
+.place-page-cover img,
+.place-page-gallery img {
+  display: block;
+  height: 100%;
+  object-fit: cover;
+  width: 100%;
+}
+
+.place-page-gallery {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 56px;
+}
+
+.place-page-gallery figure {
+  height: 220px;
+  margin: 0;
+  overflow: hidden;
+}
+
+.place-page-gallery img {
+  transition: transform 350ms ease;
+}
+
+.place-page-gallery figure:hover img {
+  transform: scale(1.035);
+}
+
 @media (max-width: 650px) {
   .error-main {
     align-content: center;
@@ -1255,5 +1340,31 @@ p {
 
   .error-image::after {
     background: linear-gradient(180deg, var(--paper) 0%, transparent 24%);
+  }
+
+  .place-page-main {
+    padding: 34px 6% 58px;
+  }
+
+  .place-page-back {
+    margin-bottom: 22px;
+  }
+
+  .place-page-intro {
+    gap: 28px;
+    grid-template-columns: 1fr;
+  }
+
+  .place-page-cover {
+    height: min(72vw, 380px);
+  }
+
+  .place-page-gallery {
+    gap: 10px;
+    margin-top: 30px;
+  }
+
+  .place-page-gallery figure {
+    height: 27vw;
   }
 }

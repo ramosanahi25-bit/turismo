@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Descubre Cuenca, Ecuador: arquitectura colonial, naturaleza y cultura.">
+  <title>Cuenca - Guía de viaje</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <a class="brand" href="#inicio" aria-label="Cuenca, inicio">
+      <span class="brand-mark">C</span>
+      <span>CUENCA<span class="brand-period">.</span></span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#lugares">Lugares</a>
+      <a href="#historia">Historia</a>
+      <a class="nav-cta" href="#planificar">Planifica tu viaje <span>→</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Ecuador, provincia del Azuay</p>
+        <h1 id="hero-title">La ciudad de<br><em>la eterna primavera.</em></h1>
+        <p class="hero-description">
+          Calles empedradas, balcones floridos y montañas a la vista.
+          Cuenca invita a descubrir su historia a paso lento.
+        </p>
+        <a class="button button-dark" href="#lugares">Explorar lugares <span class="button-arrow">→</span></a>
+        <div class="hero-note" aria-label="Destino recomendado">
+          <span class="note-stars">✦</span>
+          <span>Patrimonio Cultural<br>de la Humanidad</span>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap">
+        <img class="hero-image" src="imgs/banner.jpg" alt="Paisaje panorámico de Cuenca">
+        <div class="hero-stamp">Desde<br>1557</div>
+        <div class="hero-image-caption">
+          <span>Panorama urbano</span>
+          <span>02°53′ S</span>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#historia"><span></span> Descubre</a>
+      <span class="hero-index">01 / 06</span>
+    </section>
+
+    <section class="intro section-wrap" id="historia">
+      <p class="section-kicker"><span>01</span> Una ciudad con alma</p>
+      <div class="intro-content">
+        <h2>Historia viva entre<br><em>tradición y naturaleza.</em></h2>
+        <div class="intro-text">
+          <p>
+            Entre ríos, iglesias y talleres artesanales, Cuenca conserva una
+            identidad única. Su centro histórico fue declarado Patrimonio
+            Cultural de la Humanidad por la UNESCO.
+          </p>
+          <a class="text-link" href="#lugares">Conoce sus rincones <span>→</span></a>
+        </div>
+      </div>
+      <div class="stats-row">
+        <div class="stat"><strong>2.560</strong><span>metros sobre<br>el nivel del mar</span></div>
+        <div class="stat"><strong>4</strong><span>ríos atraviesan<br>la ciudad</span></div>
+        <div class="stat"><strong>1999</strong><span>Patrimonio<br>de la UNESCO</span></div>
+        <p class="stats-note">“Cuenca se vive despacio, con los ojos bien abiertos.”</p>
+      </div>
+    </section>
+
+    <section class="places section-wrap" id="lugares">
+      <div class="places-heading">
+        <div>
+          <p class="section-kicker"><span>02</span> Lugares imprescindibles</p>
+          <h2>Lugares para <em>recordar.</em></h2>
+        </div>
+        <p>Desde plazas históricas hasta paisajes<br>que parecen de otro mundo.</p>
+      </div>
+
+      <div class="discover-tools">
+        <div class="filters" role="group" aria-label="Filtrar lugares">
+          <button class="filter-button is-active" type="button" data-filter="todos" aria-pressed="true">Todos <span>06</span></button>
+          <button class="filter-button" type="button" data-filter="historia" aria-pressed="false">Historia <span>02</span></button>
+          <button class="filter-button" type="button" data-filter="naturaleza" aria-pressed="false">Naturaleza <span>02</span></button>
+          <button class="filter-button" type="button" data-filter="miradores" aria-pressed="false">Miradores <span>01</span></button>
+          <button class="filter-button" type="button" data-filter="cultura" aria-pressed="false">Cultura <span>01</span></button>
+        </div>
+        <label class="search-box">
+          <span class="sr-only">Buscar lugares</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"></circle><path d="m16 16 4 4"></path></svg>
+          <input id="place-search" type="search" placeholder="Buscar lugar">
+        </label>
+      </div>
+
+      <p class="results-count" id="results-count" aria-live="polite">Mostrando 6 lugares</p>
+
+      <div class="places-grid">
+        <article class="place-card place-card-featured" data-category="historia" data-name="Parque Calderón">
+          <a class="place-image-link" href="pages/lugar1.html" aria-label="Ver Parque Calderón">
+            <img src="imgs/lugar1/img1.jpg" alt="Parque Calderón">
+            <span class="place-number">01</span><span class="image-arrow">↗</span>
+          </a>
+          <div class="place-details">
+            <div class="place-meta"><span>Centro histórico</span><span class="place-dot"></span><span>Historia</span></div>
+            <h3>Parque Calderón</h3>
+            <p>El corazón de Cuenca, rodeado de arquitectura colonial y la Catedral Nueva.</p>
+            <a class="card-link" href="pages/lugar1.html">Descubre más <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="place-card" data-category="historia" data-name="Catedral Nueva">
+          <a class="place-image-link" href="pages/lugar2.html" aria-label="Ver Catedral Nueva">
+            <img src="imgs/lugar2/img1.jpg" alt="Catedral Nueva de Cuenca">
+            <span class="place-number">02</span><span class="image-arrow">↗</span>
+          </a>
+          <div class="place-details">
+            <div class="place-meta"><span>Centro histórico</span><span class="place-dot"></span><span>Arquitectura</span></div>
+            <h3>Catedral Nueva</h3>
+            <p>Sus tres cúpulas azules forman una imagen inolvidable del centro de la ciudad.</p>
+            <a class="card-link" href="pages/lugar2.html">Descubre más <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="place-card" data-category="naturaleza" data-name="Parque Nacional Cajas">
+          <a class="place-image-link" href="pages/lugar3.html" aria-label="Ver Parque Nacional Cajas">
+            <img src="imgs/lugar3/img1.jpg" alt="Paisaje del Parque Nacional Cajas">
+            <span class="place-number">03</span><span class="image-arrow">↗</span>
+          </a>
+          <div class="place-details">
+            <div class="place-meta"><span>Fuera de la ciudad</span><span class="place-dot"></span><span>Naturaleza</span></div>
+            <h3>Parque Nacional Cajas</h3>
+            <p>Lagunas, senderos y páramos únicos a pocos minutos de Cuenca.</p>
+            <a class="card-link" href="pages/lugar3.html">Descubre más <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="place-card" data-category="miradores" data-name="Barrio de Turi">
+          <a class="place-image-link" href="pages/lugar4.html" aria-label="Ver Barrio de Turi">
+            <img src="imgs/lugar4/img1.jpg" alt="Vista de Cuenca desde Turi">
+            <span class="place-number">04</span><span class="image-arrow">↗</span>
+          </a>
+          <div class="place-details">
+            <div class="place-meta"><span>Mirador</span><span class="place-dot"></span><span>Vistas</span></div>
+            <h3>Barrio de Turi</h3>
+            <p>Una de las mejores vistas panorámicas de Cuenca al caer la tarde.</p>
+            <a class="card-link" href="pages/lugar4.html">Descubre más <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="place-card" data-category="naturaleza" data-name="Río Tomebamba">
+          <a class="place-image-link" href="pages/lugar5.html" aria-label="Ver Río Tomebamba">
+            <img src="imgs/lugar5/img1.jpg" alt="Río Tomebamba">
+            <span class="place-number">05</span><span class="image-arrow">↗</span>
+          </a>
+          <div class="place-details">
+            <div class="place-meta"><span>Paseo urbano</span><span class="place-dot"></span><span>Naturaleza</span></div>
+            <h3>Río Tomebamba</h3>
+            <p>Paseos junto al agua, puentes históricos y casas tradicionales.</p>
+            <a class="card-link" href="pages/lugar5.html">Descubre más <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="place-card" data-category="cultura" data-name="Museo Pumapungo">
+          <a class="place-image-link" href="pages/lugar6.html" aria-label="Ver Museo Pumapungo">
+            <img src="imgs/lugar6/img1.jpg" alt="Museo Pumapungo">
+            <span class="place-number">06</span><span class="image-arrow">↗</span>
+          </a>
+          <div class="place-details">
+            <div class="place-meta"><span>Museo</span><span class="place-dot"></span><span>Cultura</span></div>
+            <h3>Museo Pumapungo</h3>
+            <p>Arqueología, arte y jardines que cuentan mil años de historia andina.</p>
+            <a class="card-link" href="pages/lugar6.html">Descubre más <span>→</span></a>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>No encontramos lugares con esa búsqueda.</p>
+    </section>
+
+    <section class="closing-banner" id="planificar">
+      <img src="imgs/banner.jpg" alt="">
+      <div class="closing-overlay"></div>
+      <div class="closing-content">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Tu próxima aventura</p>
+        <h2>Cuenca te espera.<br><em>Empieza a descubrirla.</em></h2>
+        <a class="button button-light" href="#lugares">Planificar visita <span class="button-arrow">→</span></a>
+      </div>
+      <span class="closing-side-note">ECUADOR · CUENCA · AZUAY</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#inicio">
+      <span class="brand-mark">C</span>
+      <span>CUENCA<span class="brand-period">.</span></span>
+    </a>
+    <p>Un viaje para recordar.</p>
+    <a class="back-top" href="#inicio">Volver arriba <span>↑</span></a>
+    <span class="footer-copy">© 2026</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
